@@ -1,0 +1,89 @@
+Project name: Baze de date - magazin de jucarii
+====================================
+Budget: 2000$
+
+Description: 
+baza de date care sa acopere toate necesitatile unei afaceri de vanzari specializata in jucarii
+
+Code:
+-- Crearea bazei de date
+CREATE DATABASE magazin_jucarii;
+USE magazin_jucarii;
+
+-- Crearea tabelelor
+
+-- Tabelul categorii
+CREATE TABLE categorii (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nume VARCHAR(100) NOT NULL
+);
+
+-- Tabelul produse
+CREATE TABLE produse (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nume VARCHAR(100) NOT NULL,
+    descriere TEXT,
+    pret DECIMAL(10, 2) NOT NULL,
+    stoc INT NOT NULL,
+    id_categorie INT,
+    FOREIGN KEY (id_categorie) REFERENCES categorii(id)
+);
+
+-- Tabelul clienti
+CREATE TABLE clienti (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nume VARCHAR(100) NOT NULL,
+    email VARCHAR(100) NOT NULL,
+    adresa TEXT
+);
+
+-- Tabelul comenzi
+CREATE TABLE comenzi (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    id_client INT,
+    data_comenzii DATETIME DEFAULT CURRENT_TIMESTAMP,
+    status VARCHAR(50),
+    FOREIGN KEY (id_client) REFERENCES clienti(id)
+);
+
+-- Tabelul detalii_comenzi
+CREATE TABLE detalii_comenzi (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    id_comanda INT,
+    id_produs INT,
+    cantitate INT NOT NULL,
+    pret DECIMAL(10, 2) NOT NULL,
+    FOREIGN KEY (id_comanda) REFERENCES comenzi(id),
+    FOREIGN KEY (id_produs) REFERENCES produse(id)
+);
+
+-- Inserarea unor categorii
+INSERT INTO categorii (nume) VALUES
+('Jucării educative'),
+('Jucării pentru copii mici'),
+('Jucării de exterior'),
+('Jucării pentru băieți'),
+('Jucării pentru fete');
+
+-- Inserarea unor produse
+INSERT INTO produse (nume, descriere, pret, stoc, id_categorie) VALUES
+('Puzzle educativ', 'Puzzle de 100 piese pentru copii', 25.50, 100, 1),
+('Mașinuță de jucărie', 'Mașină mică de jucărie, diferite culori', 15.30, 200, 4),
+('Set de joacă în aer liber', 'Set cu mingea și frisbee pentru copii', 40.00, 50, 3),
+('Papusa de pluș', 'Papusa moale de pluș, 30 cm', 20.00, 150, 5);
+
+-- Inserarea unor clienți
+INSERT INTO clienti (nume, email, adresa) VALUES
+('Ion Popescu', 'ion.popescu@email.com', 'Str. Exemplu 123, București'),
+('Maria Ionescu', 'maria.ionescu@email.com', 'Str. Test 456, Cluj-Napoca');
+
+-- Inserarea unor comenzi
+INSERT INTO comenzi (id_client, status) VALUES
+(1, 'În proces'),
+(2, 'Livrat');
+
+-- Inserarea detaliilor comenzii
+INSERT INTO detalii_comenzi (id_comanda, id_produs, cantitate, pret) VALUES
+(1, 1, 2, 25.50),
+(1, 2, 1, 15.30),
+(2, 3, 1, 40.00);

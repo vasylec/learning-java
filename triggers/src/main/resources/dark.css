@@ -1,0 +1,67 @@
+/* ----------------------------- */
+/*           DARK THEME          */
+/* ----------------------------- */
+
+.root {
+    -fx-background-color: #1e1e1e;
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+/* TextFields */
+.text-field {
+    -fx-background-color: #2a2a2a;
+    -fx-text-fill: #dddddd;
+    -fx-border-color: #444;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 6px;
+}
+
+.text-field:focused {
+    -fx-border-color: #8ab4f8;
+}
+
+/* Labels */
+.label {
+    -fx-text-fill: #e0e0e0;
+    -fx-font-size: 14px;
+}
+
+/* Buttons */
+.button {
+    -fx-background-color: #3a3f44;
+    -fx-text-fill: #e0e0e0;
+    -fx-background-radius: 5;
+    -fx-padding: 8px 15px;
+}
+
+.button:hover {
+    -fx-background-color: #50565c;
+}
+
+.button:pressed {
+    -fx-background-color: #292d30;
+}
+
+/* ProgressBar */
+.progress-bar .bar {
+    -fx-background-color: #76ff03;
+}
+
+.progress-bar {
+    -fx-accent: #76ff03;
+}
+
+/* ComboBox */
+.combo-box {
+    -fx-background-color: #2a2a2a;
+}
+
+.combo-box .list-cell {
+    -fx-text-fill: #e0e0e0;
+}
+
+.combo-box-popup .list-view {
+    -fx-background-color: #2a2a2a;
+    -fx-border-color: #444;
+}

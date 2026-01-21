@@ -1,0 +1,44 @@
+Creează o aplicație MVC pentru gestionarea proiectelor IT în care sarcinile sunt
+organizate pe niveluri de ierarhie.
+
+1. Crearea proiectelor IT:
+Aplicația va permite crearea de proiecte IT. Fiecare proiect va putea avea mai multe
+niveluri de subproiecte și sarcini. Utilizatorul va putea atribui sarcini fiecărui subproiect,
+fiecare sarcină având un stadiu de progres și un termen limită.
+
+2. Ierarhizarea sarcinilor:
+Sarcinile vor fi organizate ierarhic pe mai multe niveluri (proiect -> subproiect ->
+sarcină). Sarcinile din subproiecte trebuie finalizate înainte ca subproiectul să fie
+considerat complet, iar completarea tuturor subproiectelor va marca finalizarea
+proiectului.
+
+3. Progresul sarcinilor:
+Aplicația va permite monitorizarea progresului fiecărei sarcini. Utilizatorul va putea
+raporta progresul pe măsură ce sarcinile sunt realizate, iar subproiectele și proiectele vor
+fi actualizate în funcție de stadiul sarcinilor.
+
+4. Meniul aplicației:
+Meniul trebuie să ofere opțiuni avansate pentru gestionarea proiectelor, subproiectelor și
+sarcinilor, inclusiv adăugarea, editarea și ștergerea fiecăruia dintre acestea. De asemenea,
+trebuie să existe opțiunea de raportare a progresului pentru fiecare sarcină, cu
+actualizarea stadiului general al proiectului.
+
+5. Afișarea informațiilor:
+Utilizatorul va putea vizualiza proiectele și subproiectele într-o structură ierarhică, fiecare
+având un stadiu de progres și un termen limită. Sarcinile și subproiectele vor fi afișate în
+funcție de statusul lor de completare.
+
+
+Model:
+Modelul va gestiona informațiile despre proiecte, subproiecte și sarcini, inclusiv progresul
+fiecărei sarcini și termenul limită asociat.
+
+
+View:
+View-ul va afișa ierarhia proiectelor și subproiectelor, permițând utilizatorului să vadă progresul
+și detaliile fiecărei sarcini. Meniul va permite accesarea și gestionarea fiecărui nivel al ierarhiei.
+
+
+Controller:
+Controller-ul va gestiona operațiile de creare, ștergere și editare pentru proiecte, subproiecte și
+sarcini, precum și raportarea progresului și actualizarea stadiului general al proiectului.

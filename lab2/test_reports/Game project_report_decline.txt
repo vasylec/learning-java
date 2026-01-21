@@ -1,0 +1,9 @@
+Project name: Game project
+====================================
+Budget: 1000$
+
+Description: 
+A simple game for kids to learn AI
+
+Code:
+No code for this project.

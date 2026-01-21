@@ -1,0 +1,89 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "lab9.Main",
+            "projectName": "Java_3b7c332a"
+        },
+        {
+            "type": "java",
+            "name": "App",
+            "request": "launch",
+            "mainClass": "lab8.App",
+            "projectName": "Java_3b7c332a"
+        },
+        {
+            "type": "java",
+            "name": "App_update",
+            "request": "launch",
+            "mainClass": "App_update",
+            "projectName": "Java_3b7c332a"
+        },
+        {
+            "type": "java",
+            "name": "App",
+            "request": "launch",
+            "mainClass": "App",
+            "projectName": "Java_3b7c332a"
+        },
+        {
+            "type": "java",
+            "name": "App",
+            "request": "launch",
+            "mainClass": "lab6.App",
+            "projectName": "Java_3b7c332a"
+        },
+        {
+            "type": "java",
+            "name": "App",
+            "request": "launch",
+            "mainClass": "lab5.App",
+            "projectName": "Java_3b7c332a"
+        },
+        {
+            "type": "java",
+            "name": "Application",
+            "request": "launch",
+            "mainClass": "lab4.Application",
+            "projectName": "Java_3b7c332a"
+        },
+        {
+            "type": "java",
+            "name": "App",
+            "request": "launch",
+            "mainClass": "lab4.App",
+            "projectName": "Java_3b7c332a"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "Java_3b7c332a"
+        },
+        {
+            "type": "java",
+            "name": "Calculator",
+            "request": "launch",
+            "mainClass": "Calculator",
+            "projectName": "Java_3b7c332a"
+        },
+        {
+            "type": "java",
+            "name": "lab2",
+            "request": "launch",
+            "mainClass": "lab2.lab2",
+            "projectName": "Java_3b7c332a"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "lab11.Main",
+            "vmArgs": "--module-path \"C:\\Program Files (x86)\\Java\\javafx-sdk-25\\lib\" --add-modules javafx.controls,javafx.fxml,javafx.media --enable-native-access=javafx.graphics --enable-native-access=javafx.media",
+            "args": ""
+        }
+    ]
+}

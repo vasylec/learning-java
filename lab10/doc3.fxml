@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane fx:id="anchorPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lab10.Controller3">
+   <children>
+      <TextField layoutX="59.0" layoutY="94.0" />
+      <TextField layoutX="228.0" layoutY="94.0" />
+      <TextField layoutX="390.0" layoutY="94.0" />
+      <TextField layoutX="60.0" layoutY="138.0" />
+      <TextField layoutX="229.0" layoutY="138.0" />
+      <TextField layoutX="391.0" layoutY="138.0" />
+      <TextField layoutX="60.0" layoutY="188.0" />
+      <TextField layoutX="229.0" layoutY="188.0" />
+      <TextField layoutX="391.0" layoutY="188.0" />
+      <MenuBar layoutY="2.0">
+        <menus>
+          <Menu mnemonicParsing="false" text="File">
+            <items>
+              <MenuItem fx:id="save" mnemonicParsing="false" text="Save" />
+                  <MenuItem fx:id="open" mnemonicParsing="false" text="Open" />
+                  <MenuItem fx:id="exit" mnemonicParsing="false" text="Exit" />
+            </items>
+          </Menu>
+          <Menu mnemonicParsing="false" text="Edit">
+            <items>
+              <MenuItem mnemonicParsing="false" text="Delete" />
+            </items>
+          </Menu>
+          <Menu mnemonicParsing="false" text="Help">
+            <items>
+              <MenuItem mnemonicParsing="false" text="About" />
+            </items>
+          </Menu>
+        </menus>
+      </MenuBar>
+   </children>
+</AnchorPane>

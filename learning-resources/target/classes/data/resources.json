@@ -1,0 +1,146 @@
+[
+  {
+    "titlu": "JavaFX Basics",
+    "tip": "Video",
+    "level": "Beginner",
+    "link": "https://example.com/javafx-basics"
+  },
+  {
+    "titlu": "OOP in Java",
+    "tip": "Article",
+    "level": "Intermediate",
+    "link": "https://example.com/oop-java"
+  },
+  {
+    "titlu": "Git and GitHub",
+    "tip": "Course",
+    "level": "Beginner",
+    "link": "https://example.com/git-course"
+  },
+  {
+    "titlu": "Data Structures",
+    "tip": "Article",
+    "level": "Advanced",
+    "link": "https://example.com/data-structures"
+  },
+  {
+    "titlu": "Java Concurrency Explained",
+    "tip": "Article",
+    "level": "Advanced",
+    "link": "https://example.com/java-concurrency"
+  },
+  {
+    "titlu": "Spring Boot REST API",
+    "tip": "Course",
+    "level": "Intermediate",
+    "link": "https://example.com/spring-rest"
+  },
+  {
+    "titlu": "Design Patterns in Java",
+    "tip": "Video",
+    "level": "Advanced",
+    "link": "https://example.com/design-patterns"
+  },
+  {
+    "titlu": "MySQL for Beginners",
+    "tip": "Article",
+    "level": "Beginner",
+    "link": "https://example.com/mysql-basics"
+  },
+  {
+    "titlu": "Algorithms in Java",
+    "tip": "Course",
+    "level": "Advanced",
+    "link": "https://example.com/java-algorithms"
+  },
+  {
+    "titlu": "HTML & CSS Fundamentals",
+    "tip": "Video",
+    "level": "Beginner",
+    "link": "https://example.com/html-css"
+  },
+  {
+    "titlu": "Java Lambda Expressions",
+    "tip": "Article",
+    "level": "Intermediate",
+    "link": "https://example.com/java-lambda"
+  },
+  {
+    "titlu": "Maven Build System",
+    "tip": "Video",
+    "level": "Beginner",
+    "link": "https://example.com/maven-intro"
+  },
+  {
+    "titlu": "Unit Testing with JUnit",
+    "tip": "Course",
+    "level": "Intermediate",
+    "link": "https://example.com/junit-course"
+  },
+  {
+    "titlu": "JavaFX UI Styling",
+    "tip": "Article",
+    "level": "Intermediate",
+    "link": "https://example.com/javafx-styling"
+  },
+  {
+    "titlu": "REST API Principles",
+    "tip": "Video",
+    "level": "Beginner",
+    "link": "https://example.com/rest-principles"
+  },
+  {
+    "titlu": "Kotlin for Java Developers",
+    "tip": "Course",
+    "level": "Intermediate",
+    "link": "https://example.com/kotlin-java"
+  },
+  {
+    "titlu": "Clean Code Practices",
+    "tip": "Article",
+    "level": "Advanced",
+    "link": "https://example.com/clean-code"
+  },
+  {
+    "titlu": "Docker Basics",
+    "tip": "Video",
+    "level": "Beginner",
+    "link": "https://example.com/docker-basics"
+  },
+  {
+    "titlu": "Microservices Architecture",
+    "tip": "Course",
+    "level": "Advanced",
+    "link": "https://example.com/microservices"
+  },
+  {
+    "titlu": "Java Streams API",
+    "tip": "Article",
+    "level": "Intermediate",
+    "link": "https://example.com/java-streams"
+  },
+  {
+    "titlu": "Version Control Mastery",
+    "tip": "Course",
+    "level": "Beginner",
+    "link": "https://example.com/git-mastery"
+  },
+  {
+    "titlu": "Multithreading in Practice",
+    "tip": "Video",
+    "level": "Advanced",
+    "link": "https://example.com/multithreading"
+  },
+  {
+    "titlu": "API Security Essentials",
+    "tip": "Article",
+    "level": "Intermediate",
+    "link": "https://example.com/api-security"
+  },
+  {
+    "titlu": "Cloud Deployment Intro",
+    "tip": "Video",
+    "level": "Beginner",
+    "link": "https://example.com/cloud-deploy"
+  }
+]
